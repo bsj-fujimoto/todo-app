@@ -9,7 +9,7 @@
     "contract:consumer": "mkdir -p test-results && node --test --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=test-results/consumer-contract.xml test/contract/*.test.js"
   },
   "devDependencies": {
-    "@pact-foundation/pact": "17.1.4",
+    "@pact-foundation/pact": "17.1.6",
     "happy-dom": "20.14.6"
   }
 }
